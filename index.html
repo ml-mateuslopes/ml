@@ -563,6 +563,17 @@ body.sem-efeitos .pf-mesa{animation:none}
   .linha-nome{font-size:19px}
   .duvidas-foto{display:none}
 }
+
+/* Celular: a faixa cobre o corte da foto e o texto vem depois dela */
+.abertura-cel{display:none}
+@media (max-width:899px){
+  .abertura-texto > .intro,.abertura-texto > .acao{display:none}
+  .abertura-cel{display:block;max-width:var(--largura);margin:0 auto;padding:6px var(--margem) 8px}
+  .abertura-cel .intro{margin-top:0}
+  .faixas{margin-top:-13vw;padding:22px 0 40px}
+  .c-conversa{bottom:24%}
+  .f2{top:33%}
+}
 /* ---------- Barra do protótipo (não vai para o site) ---------- */
 .prototipo{position:fixed;left:8px;right:8px;bottom:8px;z-index:100;display:flex;flex-wrap:nowrap;overflow-x:auto;align-items:center;gap:6px;
   background:var(--tinta);color:var(--creme);padding:8px 10px;border-radius:12px;font:500 12px/1.2 var(--texto);max-width:640px}
@@ -716,6 +727,16 @@ body.sem-efeitos .mao{font-family:var(--texto);font-size:14px!important}
   <div class="faixa faixa-1"><div class="trilho"><span>Criatividade com intenção</span><span>Identidade de marca</span><span>Feito no Brasil</span><span>Sua história vira marca</span><span>Para profissionais liberais e pequenos negócios</span><span>Criatividade com intenção</span><span>Identidade de marca</span><span>Feito no Brasil</span><span>Sua história vira marca</span><span>Para profissionais liberais e pequenos negócios</span></div><div class="trilho"><span>Criatividade com intenção</span><span>Identidade de marca</span><span>Feito no Brasil</span><span>Sua história vira marca</span><span>Para profissionais liberais e pequenos negócios</span><span>Criatividade com intenção</span><span>Identidade de marca</span><span>Feito no Brasil</span><span>Sua história vira marca</span><span>Para profissionais liberais e pequenos negócios</span></div></div>
   <div class="faixa faixa-2"><div class="trilho"><span>Cada escolha tem um motivo</span><span>Logotipo</span><span>Identidade visual</span><span>Landing page</span><span>Papelaria</span><span>Do conceito à entrega</span><span>Cada escolha tem um motivo</span><span>Logotipo</span><span>Identidade visual</span><span>Landing page</span><span>Papelaria</span><span>Do conceito à entrega</span></div><div class="trilho"><span>Cada escolha tem um motivo</span><span>Logotipo</span><span>Identidade visual</span><span>Landing page</span><span>Papelaria</span><span>Do conceito à entrega</span><span>Cada escolha tem um motivo</span><span>Logotipo</span><span>Identidade visual</span><span>Landing page</span><span>Papelaria</span><span>Do conceito à entrega</span></div></div>
 </div>
+<div class="abertura-cel">
+  <p class="intro">Antes de qualquer desenho, eu escuto a sua história. A marca nasce dessa conversa e traduz quem você é em forma, cor e elementos.</p>
+
+  <div class="acao">
+    <a class="botao" target="_blank" rel="noopener" href="https://wa.me/5521920506514?text=Ol%C3%A1%2C%20Mateus%21%20Vim%20pela%20sua%20vitrine%20e%20quero%20pedir%20um%20or%C3%A7amento.">Peça um orçamento
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <span class="micro">Me chama no WhatsApp. Quem responde sou eu.</span>
+  </div>
+</div>
+
 
 <section class="pra-voce" aria-labelledby="pra-voce-titulo">
   <div class="pra-voce-grade">
