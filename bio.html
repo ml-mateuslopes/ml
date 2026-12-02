@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mateus Lopes · links</title>
+<meta name="description" content="Identidade de marca, landing page e papelaria para profissionais liberais. Escolha por onde começar.">
+<link rel="canonical" href="https://mateuslopes.com.br/bio">
+<meta property="og:title" content="Mateus Lopes · Identidade de marca">
+<meta property="og:description" content="Escolha por onde começar.">
+<meta property="og:image" content="https://mateuslopes.com.br/img/og.jpg">
+<meta name="theme-color" content="#EDE6D9">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Mynerve&family=Sora:wght@300;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#0F3D2E;--creme:#EDE6D9;--laranja:#C4512D;--acafrao:#D69A2D;--tinta:#16231E;--verde-suave:#3B5A4E;--creme-suave:#CFC6B6}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--tinta);font:400 16px/1.5 'Inter',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px;border-radius:4px}
+.mao{font-family:'Mynerve',cursive}
+main{max-width:480px;margin:0 auto;padding:22px 18px 28px}
+
+/* topo compacto */
+.topo{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:end;padding-bottom:18px;border-bottom:1.5px solid var(--verde)}
+.retrato{position:relative;width:96px;height:118px}
+.retrato .arco{position:absolute;inset:18px 0 0;background:var(--verde);border-radius:999px 999px 0 0}
+.retrato img{position:absolute;left:50%;top:0;width:124px;height:auto;transform:translateX(-50%)}
+.retrato{overflow:hidden;border-radius:0 0 0 0}
+.retrato .ponto{position:absolute;right:-4px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--laranja)}
+.quem .logo svg{height:26px;width:auto;display:block;margin-bottom:10px}
+.quem h1{margin:0;font:700 24px/1.05 'Sora',sans-serif;color:var(--verde);letter-spacing:-.02em}
+.quem p{margin:6px 0 0;font-size:14.5px;line-height:1.4;color:var(--verde-suave)}
+.nota{margin:14px 0 4px 4px;font-size:19px;color:var(--verde);transform:rotate(-2deg)}
+
+/* cartões: papéis sobrepostos, mas a leitura é de lista */
+.cartoes{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
+.cartao{position:relative}
+.cartao a{position:relative;display:grid;grid-template-columns:1fr 104px;align-items:center;gap:26px;min-height:112px;padding:16px 14px 16px 18px;text-decoration:none;color:var(--tinta);
+  background:#fff;border-radius:14px;box-shadow:0 1px 1px rgba(22,35,30,.08),0 10px 22px -14px rgba(22,35,30,.45);transition:transform .2s}
+.cartao:nth-child(odd) a{rotate:-.8deg}
+.cartao:nth-child(even) a{rotate:.7deg}
+.cartao:nth-child(3n) a{border-radius:14px 14px 14px 4px}
+.cartao a:hover{transform:translateY(-2px)}
+.cartao b{display:block;font:600 18px/1.2 'Sora',sans-serif;color:var(--verde);letter-spacing:-.01em}
+.cartao span.sub{display:block;margin-top:5px;font-size:13.5px;line-height:1.35;color:var(--verde-suave)}
+.cartao .foto{position:relative;width:104px;height:104px;margin:-26px -4px -26px 0;border-radius:10px;overflow:visible}
+.cartao .foto img{width:100%;height:100%;object-fit:cover;border-radius:10px;box-shadow:0 10px 18px -10px rgba(22,35,30,.5);rotate:3deg}
+.cartao:nth-child(even) .foto img{rotate:-3deg}
+.selo{position:absolute;left:-16px;bottom:-10px;z-index:2;display:grid;place-items:center;width:66px;height:66px;border-radius:50%;
+  background:var(--laranja);color:#fff;text-align:center;font:600 9px/1.1 'Inter',sans-serif;padding:6px;rotate:-10deg}
+.selo strong{display:block;font:700 14px/1 'Sora',sans-serif;margin-top:2px;white-space:nowrap}
+.selo.verde strong{font-size:11.5px}
+.selo.verde{background:var(--verde)}
+/* cartão de destaque: falar comigo */
+.cartao.zap a{background:var(--verde);color:var(--creme);grid-template-columns:52px 1fr 28px;min-height:84px}
+.cartao.zap b{color:var(--creme)}
+.cartao.zap span.sub{color:var(--creme-suave)}
+.cartao.zap img{width:52px;height:52px;border-radius:50%;display:block}
+.cartao.zap .seta{width:28px;height:28px;border-radius:50%;background:var(--laranja);display:grid;place-items:center}
+.cartao.zap .seta svg{width:15px;height:15px;color:#fff}
+
+footer{max-width:480px;margin:0 auto;padding:10px 18px 36px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--verde-suave)}
+footer .fim{display:flex;align-items:center;gap:0;flex:1}
+footer .fim i{flex:1;height:1.5px;background:var(--verde)}
+footer .fim b{width:9px;height:9px;border-radius:50%;background:var(--verde)}
+footer p{margin:0;font:500 14px/1.3 'Sora',sans-serif;color:var(--verde);white-space:nowrap}
+footer a{color:var(--verde)}
+.ig{max-width:480px;margin:0 auto;padding:0 18px 40px;font-size:13px;color:var(--verde-suave)}
+
+@media (prefers-reduced-motion:reduce){.cartao a{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <header class="topo">
+    <div class="retrato" aria-hidden="true"><div class="arco"></div><img src="/img/bracos.webp" alt="" width="900" height="1262"><i class="ponto"></i></div>
+    <div class="quem">
+      <a class="logo" href="/" aria-label="Ir para a vitrine de Mateus Lopes"><svg role="img" aria-label="ml." focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -134 280.8 135.2"><path fill="#0F3D2E" d="M0.98 -0.02 C0.49 -0.16 0.24 -0.36 0.09 -0.74 L0.00 -0.96 L-0.00 -50.00 L-0.00 -99.03 L0.09 -99.26 C0.20 -99.56 0.45 -99.80 0.76 -99.91 L1.00 -100.00 L17.00 -100.00 L33.00 -100.00 L33.24 -99.91 C33.55 -99.80 33.80 -99.56 33.92 -99.26 L34.02 -99.02 L34.03 -93.57 L34.04 -88.11 L34.14 -88.22 C34.20 -88.28 34.33 -88.45 34.44 -88.59 C34.55 -88.74 34.67 -88.88 34.71 -88.92 C34.75 -88.95 34.97 -89.22 35.21 -89.52 C35.44 -89.82 35.68 -90.10 35.73 -90.15 C35.78 -90.19 35.96 -90.39 36.13 -90.58 C37.13 -91.73 39.25 -93.68 40.45 -94.56 C40.65 -94.70 40.84 -94.84 40.88 -94.88 C40.92 -94.92 41.09 -95.05 41.26 -95.16 C41.42 -95.28 41.70 -95.48 41.88 -95.60 C42.05 -95.73 42.20 -95.83 42.22 -95.83 C42.24 -95.83 42.39 -95.93 42.56 -96.04 C42.73 -96.16 42.88 -96.25 42.89 -96.25 C42.93 -96.25 43.48 -96.59 43.50 -96.62 C43.53 -96.66 44.19 -97.04 44.23 -97.04 C44.25 -97.04 44.46 -97.15 44.70 -97.29 C48.11 -99.19 53.00 -100.60 57.62 -101.00 C63.24 -101.48 70.13 -101.08 73.83 -100.05 C73.98 -100.00 74.30 -99.92 74.54 -99.86 C76.46 -99.35 79.36 -98.21 80.96 -97.31 C81.23 -97.16 81.46 -97.04 81.48 -97.04 C81.52 -97.04 82.18 -96.66 82.21 -96.62 C82.23 -96.59 82.78 -96.25 82.82 -96.25 C82.83 -96.25 82.98 -96.16 83.15 -96.04 C83.32 -95.93 83.47 -95.83 83.49 -95.83 C83.51 -95.83 83.66 -95.73 83.83 -95.60 C84.01 -95.48 84.28 -95.28 84.45 -95.16 C84.62 -95.05 84.79 -94.92 84.83 -94.88 C84.87 -94.84 85.06 -94.70 85.25 -94.56 C86.46 -93.68 88.58 -91.73 89.58 -90.58 C89.75 -90.39 89.93 -90.19 89.98 -90.15 C90.03 -90.10 90.27 -89.82 90.50 -89.52 C90.74 -89.22 90.97 -88.94 91.02 -88.90 C91.15 -88.78 91.41 -88.45 91.71 -88.02 C91.86 -87.81 92.00 -87.63 92.02 -87.60 C92.08 -87.55 92.91 -86.36 93.16 -85.97 C93.25 -85.81 93.37 -85.65 93.41 -85.60 C93.45 -85.56 93.66 -85.22 93.87 -84.85 C94.09 -84.49 94.29 -84.16 94.31 -84.12 C94.40 -84.02 95.10 -82.75 95.31 -82.31 C95.42 -82.08 95.52 -81.89 95.54 -81.87 C95.59 -81.85 96.16 -80.66 96.56 -79.76 C96.72 -79.41 96.85 -79.13 96.86 -79.14 C96.87 -79.14 97.01 -79.46 97.18 -79.83 C97.62 -80.81 98.12 -81.85 98.17 -81.87 C98.19 -81.89 98.29 -82.08 98.40 -82.31 C98.61 -82.75 99.31 -84.02 99.39 -84.12 C99.42 -84.16 99.55 -84.37 99.68 -84.58 C100.01 -85.15 101.52 -87.44 101.67 -87.58 C101.71 -87.62 101.83 -87.78 101.94 -87.94 C102.05 -88.10 102.16 -88.25 102.19 -88.27 C102.21 -88.29 102.32 -88.43 102.44 -88.58 C102.55 -88.73 102.67 -88.88 102.71 -88.92 C102.75 -88.95 102.97 -89.22 103.21 -89.52 C103.44 -89.82 103.68 -90.10 103.73 -90.15 C103.78 -90.19 103.96 -90.39 104.13 -90.58 C105.13 -91.73 107.25 -93.68 108.45 -94.56 C108.65 -94.70 108.84 -94.84 108.88 -94.88 C108.92 -94.92 109.09 -95.05 109.26 -95.16 C109.42 -95.28 109.70 -95.48 109.88 -95.60 C110.05 -95.73 110.20 -95.83 110.22 -95.83 C110.24 -95.83 110.39 -95.93 110.56 -96.04 C110.73 -96.16 110.88 -96.25 110.89 -96.25 C110.93 -96.25 111.48 -96.59 111.50 -96.62 C111.53 -96.66 112.19 -97.04 112.23 -97.04 C112.25 -97.04 112.46 -97.15 112.70 -97.29 C116.11 -99.19 121.00 -100.60 125.62 -101.00 C131.24 -101.48 138.13 -101.08 141.83 -100.05 C141.98 -100.00 142.30 -99.92 142.54 -99.86 C144.46 -99.35 147.36 -98.21 148.96 -97.31 C149.23 -97.16 149.46 -97.04 149.48 -97.04 C149.52 -97.04 150.18 -96.66 150.21 -96.62 C150.23 -96.59 150.78 -96.25 150.82 -96.25 C150.83 -96.25 150.98 -96.16 151.15 -96.04 C151.32 -95.93 151.47 -95.83 151.49 -95.83 C151.51 -95.83 151.66 -95.73 151.83 -95.60 C152.01 -95.48 152.28 -95.28 152.45 -95.16 C152.62 -95.05 152.79 -94.92 152.83 -94.88 C152.87 -94.84 153.06 -94.70 153.25 -94.56 C154.46 -93.68 156.58 -91.73 157.58 -90.58 C157.75 -90.39 157.93 -90.19 157.98 -90.15 C158.03 -90.10 158.27 -89.82 158.50 -89.52 C158.74 -89.22 158.97 -88.94 159.02 -88.90 C159.15 -88.78 159.41 -88.45 159.71 -88.02 C159.86 -87.81 160.00 -87.63 160.02 -87.60 C160.08 -87.55 160.91 -86.36 161.16 -85.97 C161.25 -85.81 161.37 -85.65 161.41 -85.60 C161.45 -85.56 161.66 -85.22 161.87 -84.85 C162.09 -84.49 162.29 -84.16 162.31 -84.12 C162.40 -84.02 163.10 -82.75 163.31 -82.31 C163.42 -82.08 163.52 -81.89 163.54 -81.87 C163.59 -81.85 164.14 -80.71 164.52 -79.85 C164.78 -79.26 164.91 -78.97 165.19 -78.25 C165.27 -78.03 165.36 -77.84 165.38 -77.81 C165.41 -77.77 165.66 -77.13 165.96 -76.29 C166.07 -75.98 166.20 -75.63 166.24 -75.51 C166.36 -75.22 166.68 -74.22 166.79 -73.81 C166.84 -73.63 166.91 -73.42 166.94 -73.35 C166.97 -73.29 167.07 -72.95 167.16 -72.60 C167.25 -72.26 167.40 -71.70 167.49 -71.35 C168.02 -69.40 168.48 -67.27 168.75 -65.52 C168.82 -65.06 168.90 -64.63 168.92 -64.56 C168.94 -64.50 169.00 -64.13 169.04 -63.76 C169.09 -63.38 169.15 -62.98 169.17 -62.86 C169.43 -61.51 169.83 -56.60 169.95 -53.38 L170.02 -51.31 L170.02 -26.17 L170.02 -1.02 L169.92 -0.77 C169.80 -0.43 169.56 -0.21 169.21 -0.08 L168.94 0.02 L153.00 0.02 L137.06 0.02 L136.79 -0.08 C136.44 -0.20 136.20 -0.43 136.09 -0.75 L136.00 -0.98 L135.97 -29.67 L135.93 -58.35 L135.82 -59.31 C135.75 -59.84 135.67 -60.41 135.63 -60.58 C135.58 -60.76 135.54 -61.00 135.52 -61.12 C135.49 -61.36 135.24 -62.42 135.17 -62.59 C135.15 -62.64 135.06 -62.91 134.98 -63.19 C134.59 -64.45 133.48 -66.78 133.07 -67.21 C133.04 -67.24 132.92 -67.41 132.81 -67.58 C132.70 -67.76 132.52 -68.01 132.40 -68.15 C132.29 -68.28 132.15 -68.46 132.09 -68.53 C132.03 -68.61 131.84 -68.81 131.67 -68.99 C131.51 -69.17 131.32 -69.37 131.26 -69.45 C131.03 -69.75 129.47 -71.04 129.08 -71.26 C129.00 -71.31 128.86 -71.40 128.77 -71.46 C127.93 -72.04 126.58 -72.68 125.31 -73.10 C124.65 -73.33 123.33 -73.65 122.94 -73.69 C122.78 -73.71 122.63 -73.73 122.60 -73.75 C122.26 -74.01 115.74 -74.01 115.40 -73.75 C115.37 -73.73 115.22 -73.71 115.06 -73.69 C114.67 -73.65 113.35 -73.33 112.69 -73.10 C111.42 -72.68 110.07 -72.04 109.23 -71.46 C109.14 -71.40 109.00 -71.31 108.92 -71.26 C108.53 -71.04 106.97 -69.75 106.74 -69.45 C106.68 -69.37 106.49 -69.17 106.33 -68.99 C106.16 -68.81 105.97 -68.61 105.91 -68.53 C105.85 -68.46 105.71 -68.28 105.60 -68.15 C105.48 -68.01 105.30 -67.76 105.19 -67.58 C105.08 -67.41 104.96 -67.24 104.93 -67.21 C104.52 -66.78 103.41 -64.45 103.02 -63.19 C102.94 -62.91 102.85 -62.64 102.83 -62.59 C102.76 -62.42 102.51 -61.36 102.48 -61.12 C102.46 -61.00 102.42 -60.76 102.37 -60.58 C102.33 -60.41 102.24 -59.83 102.18 -59.29 L102.06 -58.31 L102.04 -29.65 L102.02 -0.98 L101.92 -0.75 C101.79 -0.42 101.56 -0.20 101.22 -0.08 L100.94 0.02 L85.00 0.02 L69.06 0.02 L68.79 -0.08 C68.44 -0.20 68.20 -0.43 68.09 -0.75 L68.00 -0.98 L67.97 -29.67 L67.93 -58.35 L67.82 -59.31 C67.75 -59.84 67.67 -60.41 67.63 -60.58 C67.58 -60.76 67.54 -61.00 67.52 -61.12 C67.49 -61.36 67.24 -62.42 67.17 -62.59 C67.15 -62.64 67.06 -62.91 66.98 -63.19 C66.59 -64.45 65.48 -66.78 65.07 -67.21 C65.04 -67.24 64.92 -67.41 64.81 -67.58 C64.70 -67.76 64.52 -68.01 64.40 -68.15 C64.29 -68.28 64.15 -68.46 64.09 -68.53 C64.03 -68.61 63.84 -68.81 63.67 -68.99 C63.51 -69.17 63.32 -69.37 63.26 -69.45 C63.03 -69.75 61.47 -71.04 61.08 -71.26 C61.00 -71.31 60.86 -71.40 60.77 -71.46 C59.93 -72.04 58.58 -72.68 57.31 -73.10 C56.65 -73.33 55.33 -73.65 54.94 -73.69 C54.78 -73.71 54.63 -73.73 54.60 -73.75 C54.58 -73.77 54.25 -73.82 53.88 -73.86 C52.44 -74.02 47.65 -73.94 47.40 -73.75 C47.37 -73.73 47.22 -73.71 47.06 -73.69 C46.67 -73.65 45.35 -73.33 44.69 -73.10 C43.42 -72.68 42.07 -72.04 41.23 -71.46 C41.14 -71.40 41.00 -71.31 40.92 -71.26 C40.53 -71.04 38.97 -69.75 38.74 -69.45 C38.68 -69.37 38.49 -69.17 38.33 -68.99 C38.16 -68.81 37.97 -68.61 37.91 -68.53 C37.85 -68.46 37.71 -68.28 37.60 -68.15 C37.48 -68.01 37.30 -67.76 37.19 -67.58 C37.08 -67.41 36.96 -67.24 36.93 -67.21 C36.52 -66.78 35.41 -64.45 35.02 -63.19 C34.94 -62.91 34.85 -62.64 34.83 -62.59 C34.76 -62.42 34.51 -61.36 34.48 -61.12 C34.46 -61.00 34.42 -60.76 34.37 -60.58 C34.33 -60.41 34.24 -59.83 34.18 -59.29 L34.06 -58.31 L34.04 -29.65 L34.02 -0.98 L33.92 -0.74 C33.80 -0.44 33.55 -0.20 33.23 -0.08 L32.98 0.02 L17.08 0.03 C3.75 0.04 1.15 0.03 0.98 -0.02Z M201.25 0.01 C200.49 -0.00 198.67 -0.19 198.62 -0.25 C198.61 -0.26 198.46 -0.30 198.29 -0.33 C197.26 -0.49 195.79 -0.91 194.66 -1.37 C194.48 -1.44 194.32 -1.50 194.30 -1.50 C194.27 -1.50 194.25 -1.52 194.25 -1.54 C194.25 -1.56 194.18 -1.59 194.10 -1.61 C194.02 -1.62 193.96 -1.65 193.96 -1.67 C193.96 -1.69 193.94 -1.71 193.92 -1.71 C193.87 -1.71 192.90 -2.17 192.88 -2.21 C192.86 -2.22 192.78 -2.27 192.69 -2.32 C192.14 -2.61 191.97 -2.71 191.42 -3.07 C191.09 -3.29 190.79 -3.49 190.77 -3.52 C190.75 -3.55 190.61 -3.65 190.47 -3.75 C189.43 -4.44 187.40 -6.48 186.67 -7.56 C186.59 -7.68 186.50 -7.79 186.47 -7.81 C186.41 -7.86 185.63 -9.06 185.62 -9.11 C185.62 -9.13 185.54 -9.29 185.43 -9.46 C185.17 -9.89 184.42 -11.43 184.42 -11.53 C184.42 -11.56 184.35 -11.72 184.28 -11.90 C183.94 -12.68 183.58 -13.87 183.40 -14.83 C183.34 -15.14 183.26 -15.50 183.23 -15.62 C183.20 -15.75 183.15 -16.06 183.13 -16.31 C183.10 -16.56 183.06 -16.93 183.04 -17.13 C183.01 -17.36 183.00 -38.47 183.00 -75.26 L183.00 -133.03 L183.09 -133.26 C183.20 -133.56 183.45 -133.80 183.76 -133.91 L184.00 -134.00 L200.00 -134.00 L216.00 -134.00 L216.24 -133.91 C216.56 -133.79 216.80 -133.56 216.91 -133.25 L217.00 -133.02 L217.02 -82.38 L217.05 -31.73 L217.13 -31.25 C217.23 -30.62 217.23 -30.61 217.45 -29.95 C217.61 -29.45 218.06 -28.45 218.21 -28.28 C218.23 -28.25 218.34 -28.10 218.44 -27.94 C218.71 -27.54 219.11 -27.06 219.44 -26.76 C219.81 -26.40 220.58 -25.79 220.65 -25.79 C220.67 -25.79 220.72 -25.76 220.75 -25.73 C220.78 -25.69 220.87 -25.63 220.94 -25.59 C221.49 -25.31 221.87 -25.13 221.97 -25.10 C222.03 -25.09 222.08 -25.06 222.08 -25.04 C222.08 -25.03 222.25 -24.97 222.45 -24.91 C223.65 -24.55 223.77 -24.53 226.10 -24.50 L228.10 -24.48 L228.30 -24.38 C228.56 -24.25 228.78 -24.03 228.91 -23.75 L229.02 -23.52 L229.02 -12.27 L229.02 -1.02 L228.92 -0.77 C228.80 -0.45 228.57 -0.21 228.23 -0.08 L227.98 0.02 L214.83 0.02 C207.60 0.02 201.49 0.02 201.25 0.01Z"/><path fill="#C4512D" d="M240.000 -19.200 A20.400 20.400 0 1 0 280.800 -19.200 A20.400 20.400 0 1 0 240.000 -19.200Z"/></svg></a>
+      <h1>Mateus Lopes</h1>
+      <p>Identidade de marca para profissionais liberais e pequenos negócios.</p>
+    </div>
+  </header>
+  <p class="nota mao">por onde você quer começar?</p>
+
+  <ul class="cartoes">
+    <li class="cartao"><a target="_blank" rel="noopener" href="https://wa.me/5521920506514?text=Ol%C3%A1%2C%20Mateus%21%20Vim%20pelo%20link%20da%20bio%20e%20quero%20um%20or%C3%A7amento%20de%20identidade%20de%20marca.">
+      <div><b>Quero minha identidade de marca</b><span class="sub">Logo, cores, tipografia e guia. A marca nasce da sua história.</span></div>
+      <div class="foto"><img src="/img/mk_caderno_simbolo.webp" alt="Símbolo desenhado num caderno" width="640" height="800"><span class="selo verde">valor na<strong>proposta</strong></span></div></a></li>
+    <li class="cartao"><a target="_blank" rel="noopener" href="https://wa.me/5521920506514?text=Ol%C3%A1%2C%20Mateus%21%20Vim%20pelo%20link%20da%20bio%20e%20quero%20um%20or%C3%A7amento%20de%20logotipo.">
+      <div><b>Preciso de um logotipo</b><span class="sub">Símbolo e nome, em versões colorida e monocromática.</span></div>
+      <div class="foto"><img src="/img/mk_cartao_ghustavo.webp" alt="Cartão de visita com logo" width="640" height="800"><span class="selo verde">valor na<strong>proposta</strong></span></div></a></li>
+    <li class="cartao"><a target="_blank" rel="noopener" href="https://wa.me/5521920506514?text=Ol%C3%A1%2C%20Mateus%21%20Vim%20pelo%20link%20da%20bio%20e%20quero%20uma%20landing%20page.">
+      <div><b>Quero uma landing page</b><span class="sub">Uma página só sua, no ar, com botão de WhatsApp.</span></div>
+      <div class="foto"><img src="/img/mk_site_no_celular.webp" alt="Site aberto num celular" width="640" height="800"><span class="selo">a partir de<strong>R$ 249</strong></span></div></a></li>
+    <li class="cartao"><a target="_blank" rel="noopener" href="https://wa.me/5521920506514?text=Ol%C3%A1%2C%20Mateus%21%20Vim%20pelo%20link%20da%20bio%20e%20quero%20a%20minha%20papelaria.">
+      <div><b>Quero minha papelaria</b><span class="sub">Timbrado, cartão e documentos da sua profissão, editáveis.</span></div>
+      <div class="foto"><img src="/img/mk_receituario_a5.webp" alt="Receituário impresso sobre a mesa" width="640" height="800"><span class="selo">a partir de<strong>R$ 70</strong></span></div></a></li>
+    <li class="cartao"><a href="/#projetos">
+      <div><b>Ver projetos</b><span class="sub">Ghustavo Guimarães, dentista, e AME, ONG no Jacaré.</span></div>
+      <div class="foto"><img src="/img/mk_paleta_em_papel.webp" alt="Amostras de cor em papel" width="640" height="800"></div></a></li>
+    <li class="cartao zap"><a target="_blank" rel="noopener" href="https://wa.me/5521920506514?text=Ol%C3%A1%2C%20Mateus%21%20Vim%20pelo%20link%20da%20bio%20e%20quero%20conversar.">
+      <img src="/img/avatar.webp" alt="" width="120" height="120">
+      <div><b>Falar comigo no WhatsApp</b><span class="sub">Quem responde sou eu.</span></div>
+      <span class="seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+  </ul>
+</main>
+<footer><span class="fim" aria-hidden="true"><i></i><b></b></span><p>ml. — Criatividade com intenção.</p></footer>
+<p class="ig"><a href="/">mateuslopes.com.br</a> · <a href="https://instagram.com/mateuslopes.ml" target="_blank" rel="noopener">@mateuslopes.ml</a></p>
+</body>
+</html>

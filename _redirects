@@ -1,11 +1,10 @@
 # Links por canal (rastreamento no Cloudflare Web Analytics)
-# Cada caminho abre a mesma página inicial, mas aparece separado no relatório.
-# /bio = link da bio do Instagram · /stories = adesivo de link nos Stories · /whats = Status do WhatsApp
+# /bio = página de links da bio do Instagram (bio.html) · /stories = adesivo de link nos Stories · /whats = Status do WhatsApp
+# /stories e /whats abrem a página inicial, mas aparecem separados no relatório.
 
 /bio/ /bio 301
 /stories/ /stories 301
 /whats/ /whats 301
 
-/bio / 200
 /stories / 200
 /whats / 200
